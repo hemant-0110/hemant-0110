@@ -77,11 +77,6 @@ An AI-powered travel planning application designed to generate personalized trav
 
 **Tech Stack:** React.js · Node.js · MongoDB · Groq API · JWT
 
-**📰 GeoNewz – News Aggregator**
-
-A region-focused news aggregation website that organizes news into categories and provides a newspaper-style browsing experience.
-
-**Tech Stack:** HTML · CSS · JavaScript · NewsData.io API
 
 **💻 Personal Portfolio Website**
 
@@ -91,13 +86,7 @@ A responsive personal portfolio showcasing my introduction, technical skills, an
 
 ---
 
-## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hemant-0110&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hemant-0110&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ## 🤝 Let's Connect & Collaborate
 
